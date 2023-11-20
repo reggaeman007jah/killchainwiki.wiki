@@ -1,0 +1,3 @@
+The QRF Dynamic generates OPFOR units soon after you have taken a patrol point. It is important to get the balance right here; some downtime is needed after an assault, but if that becomes protracted, then boredom sets in. As the environment lends itself well to large bushes and long grasses, I am experimenting with spawning in QRF from within these bushes, enabling a quicker spawn-cycle than before (I have to spawn them some distance away to preserve immersion). 
+
+This system still needs refinement, and feedback on this is most welcome.
