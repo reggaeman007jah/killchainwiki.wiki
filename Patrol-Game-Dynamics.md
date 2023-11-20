@@ -1,5 +1,8 @@
 There are some game-flow elements Killchain players should know before going out on patrol:
 
+**Map Info** 
+- On opening the map, players will be reminded of the current task in the bottom left of the screen.
+
 **Ammo Caches**
 - Enemy Ammo Boxes are scattered in the AO, shown as red explosion icons. If you locate one, use the addAction system to detonate (there is a short timer). Once destroyed, you are assigned an S.O.G. fire team, who will operate around you and try to keep you safe.
 
